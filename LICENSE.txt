@@ -1,0 +1,15 @@
+OneDeck
+Copyright (c) 2026 Shorya099. All rights reserved.
+
+You may download OneDeck from its official page, install it, and use it for free.
+
+Without written permission from the copyright holder, you may not:
+- copy, share, sell or upload OneDeck, or any part of it, anywhere else
+- change it, or make something new from it or from its code, design or logo
+- take it apart to get its code, except where the law allows this anyway
+
+OneDeck includes work by other people. That work stays under its own licenses,
+listed in THIRD-PARTY.txt. Nothing here limits the rights those licenses give you.
+
+OneDeck comes as it is, without any warranty. As far as the law allows, the
+copyright holder is not responsible for damage or loss from using it.
